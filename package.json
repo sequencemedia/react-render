@@ -50,7 +50,7 @@
     "@types/babel__register": "^7.17.3",
     "@types/debug": "^4.1.13",
     "@types/prop-types": "^15.7.15",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "chai": "^6.3.0",
     "core-js": "^3.51.0",
